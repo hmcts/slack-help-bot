@@ -56,7 +56,7 @@ stages:
               overrideAction: ${{ parameters.action }}
               keyvaultName: "infra-vault-nonprod"
               keyvaultSecret: "azure-devops-sp-token"
-              serviceConnection: "DCD-CFT-Sandbox"
+              serviceConnection: "DCD-CFT-Sandbox-WIF"
 
   - ${{ each parameter in parameters.environments }}:
       - stage: ${{ parameter.environment }}
