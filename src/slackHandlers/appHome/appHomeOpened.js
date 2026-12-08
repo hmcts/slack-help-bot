@@ -19,7 +19,12 @@ async function appHomeUnassignedIssues(userId, client) {
           email: result.fields.reporter.emailAddress,
         });
       } catch (error) {
-        console.log("Couldn't find user", result.fields.reporter.emailAddress);
+        console.log(
+          "Couldn't find Slack user for reporter of",
+          result.key,
+          result.fields.reporter.accountId,
+          error.message,
+        );
       }
 
       return appHomeIssueBlocks({
